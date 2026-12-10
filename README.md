@@ -1,8 +1,8 @@
 # Tiny LIS: Shortest Python Subsequence Solver
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
-[![GitHub](https://img.shields.io/badge/github-freehrdians--commits-green)](https://github.com/freehrdians-commits/tiny-lis-shortest-solver)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-yellow)](https://www.python.org/)
+[![make.fun · u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/freehrdians-commits/tiny-lis-shortest-solver/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/freehrdians-commits/tiny-lis-shortest-solver/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
 
 Golfed O(N log N) LIS solver (patience sorting with `bisect`), 236 bytes.
 Reads `/input/<id>.in`, writes one LIS length per test case to `/output/<id>.out`.
